@@ -1,0 +1,13 @@
+ML Engineer
+
+We need a machine learning engineer with 4+ years of experience to train and run models in production.
+
+Requirements:
+- Python and SQL
+- Scikit-learn, XGBoost and PyTorch
+- Feature engineering
+- MLOps: MLflow, model deployment and model monitoring
+- Docker and Kubernetes
+
+Preferred:
+- Airflow, Spark, AWS

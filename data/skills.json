@@ -1,0 +1,202 @@
+{
+  "Languages": {
+    "Python": [],
+    "Java": [],
+    "JavaScript": [
+      "js",
+      "es6"
+    ],
+    "TypeScript": [],
+    "C++": [],
+    "C#": [],
+    "Go": [
+      "golang",
+      "go lang"
+    ],
+    "SQL": [],
+    "R": [
+      "r programming",
+      "rstudio",
+      "r language"
+    ],
+    "Scala": []
+  },
+  "Web and backend": {
+    "React": [
+      "react.js",
+      "reactjs"
+    ],
+    "Node.js": [
+      "nodejs",
+      "node js"
+    ],
+    "Django": [],
+    "Flask": [],
+    "FastAPI": [],
+    "Spring Boot": [],
+    "HTML": [
+      "html5"
+    ],
+    "CSS": [
+      "css3"
+    ],
+    "REST APIs": [
+      "rest api",
+      "restful",
+      "restful apis"
+    ],
+    "Microservices": [
+      "microservice"
+    ]
+  },
+  "Data and ML": {
+    "Machine Learning": [
+      "ml"
+    ],
+    "Deep Learning": [],
+    "NLP": [
+      "natural language processing"
+    ],
+    "Computer Vision": [],
+    "Pandas": [],
+    "NumPy": [],
+    "Scikit-learn": [
+      "sklearn",
+      "scikit learn"
+    ],
+    "TensorFlow": [],
+    "PyTorch": [],
+    "Statistics": [
+      "statistical analysis",
+      "statistical modeling"
+    ],
+    "Data Visualization": [
+      "data visualisation"
+    ],
+    "Tableau": [],
+    "Power BI": [
+      "powerbi"
+    ],
+    "Excel": [
+      "ms excel",
+      "microsoft excel"
+    ],
+    "Spark": [
+      "pyspark",
+      "apache spark"
+    ],
+    "Airflow": [
+      "apache airflow"
+    ],
+    "ETL": [
+      "data pipelines",
+      "data pipeline"
+    ],
+    "LLMs": [
+      "llm",
+      "large language models"
+    ],
+    "XGBoost": [],
+    "Feature Engineering": [],
+    "Transformers": [
+      "transformer"
+    ],
+    "Hugging Face": [
+      "huggingface"
+    ]
+  },
+  "Cloud and tools": {
+    "AWS": [
+      "amazon web services"
+    ],
+    "Azure": [],
+    "GCP": [
+      "google cloud"
+    ],
+    "Docker": [],
+    "Kubernetes": [
+      "k8s"
+    ],
+    "Git": [
+      "github",
+      "gitlab"
+    ],
+    "CI/CD": [
+      "continuous integration"
+    ],
+    "Linux": [],
+    "PostgreSQL": [
+      "postgres"
+    ],
+    "MySQL": [],
+    "MongoDB": []
+  },
+  "Ways of working": {
+    "Agile": [
+      "scrum"
+    ],
+    "Communication": [],
+    "Leadership": [
+      "team lead",
+      "mentoring",
+      "mentored"
+    ]
+  },
+  "Generative AI": {
+    "Generative AI": [
+      "gen ai",
+      "genai"
+    ],
+    "RAG": [
+      "retrieval augmented generation"
+    ],
+    "Prompt Engineering": [],
+    "Fine-tuning": [
+      "fine tuning",
+      "fine tuned",
+      "finetuning",
+      "lora",
+      "qlora"
+    ],
+    "LangChain": [],
+    "LangGraph": [],
+    "LlamaIndex": [
+      "llama index"
+    ],
+    "AI Agents": [
+      "ai agent",
+      "agentic",
+      "llm agents"
+    ],
+    "Vector Databases": [
+      "vector database",
+      "vector db",
+      "faiss",
+      "pinecone",
+      "chromadb",
+      "weaviate"
+    ],
+    "Embeddings": [
+      "embedding"
+    ],
+    "OpenAI API": [
+      "openai"
+    ],
+    "LLM Evaluation": [
+      "llm evals",
+      "ragas"
+    ],
+    "Guardrails": []
+  },
+  "MLOps": {
+    "MLOps": [],
+    "MLflow": [],
+    "Kubeflow": [],
+    "Model Deployment": [
+      "model serving"
+    ],
+    "Model Monitoring": [
+      "drift detection"
+    ]
+  }
+}

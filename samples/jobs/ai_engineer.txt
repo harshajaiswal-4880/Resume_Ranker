@@ -1,0 +1,12 @@
+AI Engineer
+
+We need an AI engineer with 3+ years of experience to add AI features to our products.
+
+Requirements:
+- Python, FastAPI and REST APIs
+- Machine learning, deep learning and NLP
+- LLMs with the OpenAI API
+- Docker and model deployment
+
+Nice to have:
+- RAG, AWS or Azure

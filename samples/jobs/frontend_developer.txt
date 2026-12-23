@@ -1,0 +1,10 @@
+Frontend Developer
+
+We are hiring a frontend developer with 2+ years of experience.
+
+Requirements:
+- JavaScript, TypeScript and React
+- HTML, CSS and Git
+
+Good to have:
+- Node.js, Agile, strong communication

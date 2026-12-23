@@ -1,0 +1,11 @@
+Data Scientist
+
+We need a data scientist with 3+ years of experience to build and ship predictive models.
+
+Requirements:
+- Strong Python and SQL
+- Machine learning with scikit-learn and Pandas
+- Statistics and experience with NLP
+
+Nice to have:
+- PyTorch, Docker, AWS
