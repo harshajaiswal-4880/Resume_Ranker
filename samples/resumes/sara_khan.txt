@@ -1,0 +1,16 @@
+Sara Khan
+sara.khan@example.com | +91 90000 00005
+
+Summary
+Frontend developer who builds accessible web interfaces.
+
+Skills
+JavaScript, TypeScript, React, Node.js, HTML, CSS, Git, Agile, Communication
+
+Experience
+Frontend Developer, Tailspin Web, Mar 2022 - Present
+- Built React and TypeScript dashboards.
+- Wrote Node.js REST APIs and mentored two interns.
+
+Education
+BCA, Example University, 2022
